@@ -29,3 +29,5 @@ Thumbs.db
 
 # inne
 *.bundle
+
+# Pliki lokalne narzędzi pracy (nie są częścią repozytorium)
